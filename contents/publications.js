@@ -31,6 +31,22 @@ const publications = [
     ],
   },
   {
+    date: '04-26-2026',
+    title: 'Evidence of non-additional pig manure offset projects',
+    href: 'https://doi.org/10.31223/X5VB6W',
+    color: 'blue',
+    summary:
+      'We document inconsistencies in how pig manure offset projects in China account for the financial benefit of collecting and burning manure-derived methane, which calls into question the additionality of many of these projects.',
+    journal: 'EarthArXiv',
+    links: [
+      {
+        label: 'Blog post',
+        href: 'https://carbonplan.org/blog/pig-manure-inconsistencies',
+      },
+    ],
+  },
+
+  {
     date: '02-26-2026',
     title:
       'Recentering goals: A guide to CDR policymaking for a net-negative world',
