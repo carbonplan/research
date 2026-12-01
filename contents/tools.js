@@ -16,9 +16,18 @@ import {
   OAEEfficiency,
   DOREfficiency,
   OCR,
+  AGUAbstracts,
 } from '../components/tool-logos'
 
 const tools = [
+  {
+    id: 'agu-abstracts',
+    logo: <AGUAbstracts />,
+    color: 'secondary',
+    summary: 'TK.',
+    title: 'AGU Abstracts',
+    date: '12-01-2026',
+  },
   {
     id: 'climate-risk',
     logo: <OCR />,
