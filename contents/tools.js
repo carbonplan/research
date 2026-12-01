@@ -24,7 +24,7 @@ const tools = [
     id: 'agu-abstracts',
     logo: <AGUAbstracts />,
     color: 'secondary',
-    summary: 'TK.',
+    summary: 'Explore trends in CDR and SRM research.',
     title: 'AGU Abstracts',
     date: '12-01-2026',
   },
