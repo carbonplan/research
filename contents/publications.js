@@ -31,6 +31,16 @@ const publications = [
     ],
   },
   {
+    date: '05-20-2026',
+    title:
+      'Forest carbon protocols underestimate climate-driven carbon loss risks',
+    href: 'https://doi.org/10.1038/s41586-026-10571-y',
+    color: 'green',
+    summary:
+      "With colleagues, we mapped forest carbon loss risk in the contiguous U.S. and found that California's forest offsets buffer pool is likely 2.2 to 8 times too small.",
+    journal: 'Nature',
+  },
+  {
     date: '04-26-2026',
     title: 'Evidence of non-additional pig manure offset projects',
     href: 'https://doi.org/10.31223/X5VB6W',
