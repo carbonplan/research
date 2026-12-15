@@ -1,5 +1,21 @@
 const publications = [
   {
+    date: '12-01-2026',
+    title:
+      'Swapping carbonate for silicate in agricultural enhanced rock weathering',
+    href: 'https://doi.org/10.1029/2025EF007197',
+    color: 'grey',
+    summary:
+      "Enhanced silicate weathering isn't necessarily better for the climate than agricultural liming. We present a framework to explore the carbon removal trade-offs of swapping one for the other.",
+    journal: "Earth's Future",
+    links: [
+      {
+        label: 'Explainer article',
+        href: '/research/carbonate-silicate-swap',
+      },
+    ],
+  },
+  {
     date: '11-23-2026',
     title:
       'Integrated assessment models overestimate carbon removal from enhanced weathering',
