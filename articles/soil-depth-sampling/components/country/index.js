@@ -71,7 +71,7 @@ const Country = ({ map, selected, locations }) => {
     .range([0, 1])
 
   useEffect(() => {
-    const prefix = 'https://storage.googleapis.com/carbonplan-data/'
+    const prefix = 'https://carbonplan-data.s3.us-west-2.amazonaws.com/'
 
     const url = prefix + 'raw/us-atlas/conus-albers-simplified.json'
     json(url).then((us) => {
