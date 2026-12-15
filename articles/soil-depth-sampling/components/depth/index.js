@@ -27,7 +27,7 @@ const Depth = () => {
 
   useEffect(() => {
     const prefix =
-      'https://storage.googleapis.com/carbonplan-data/articles/soil-depth-sampling/'
+      'https://carbonplan-data.s3.us-west-2.amazonaws.com/articles/soil-depth-sampling/'
     const url = prefix + 'depth.json'
     json(url).then((d) => {
       setData(d)
