@@ -45,7 +45,7 @@ const SouthernCascades = () => {
 
   useEffect(() => {
     const prefix =
-      'https://storage.googleapis.com/carbonplan-data/articles/forest-offsets-explainer/'
+      'https://carbonplan-data.s3.us-west-2.amazonaws.com/articles/forest-offsets-explainer/'
 
     json(prefix + '79.json').then((geo) => {
       setSupersection(geo)

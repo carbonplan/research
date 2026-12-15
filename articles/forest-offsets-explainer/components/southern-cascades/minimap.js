@@ -12,7 +12,7 @@ const Minimap = ({ region, supersection }) => {
 
   useEffect(() => {
     const prefix =
-      'https://storage.googleapis.com/carbonplan-data/raw/us-atlas/'
+      'https://carbonplan-data.s3.us-west-2.amazonaws.com/raw/us-atlas/'
     const url = prefix + 'nation-albers-10m-simplified.json'
     json(url).then((us) => {
       setConus(geoPath()(feature(us, us.objects.nation)))

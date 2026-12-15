@@ -23,7 +23,7 @@ const RiskMaps = () => {
 
   useEffect(() => {
     const prefix =
-      'https://storage.googleapis.com/carbonplan-data/raw/us-atlas/'
+      'https://carbonplan-data.s3.us-west-2.amazonaws.com/raw/us-atlas/'
     const url = prefix + 'conus-albers-simplified.json'
     json(url).then((us) => {
       setPath(geoPath()(feature(us, us.objects.states)))

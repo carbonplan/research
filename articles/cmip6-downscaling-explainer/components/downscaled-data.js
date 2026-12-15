@@ -242,7 +242,7 @@ const DownscaledData = () => {
                 fill={theme.colors.background}
                 opacity={1}
                 source={
-                  'https://storage.googleapis.com/carbonplan-maps/world-atlas/ocean-50m.json'
+                  'https://carbonplan-data.s3.us-west-2.amazonaws.com/raw/world-atlas/ocean-50m.json'
                 }
                 feature={'ocean'}
               />
@@ -308,7 +308,7 @@ const DownscaledData = () => {
                   fill={theme.colors.background}
                   opacity={1}
                   source={
-                    'https://storage.googleapis.com/carbonplan-maps/world-atlas/ocean-50m.json'
+                    'https://carbonplan-data.s3.us-west-2.amazonaws.com/raw/world-atlas/ocean-50m.json'
                   }
                   feature={'ocean'}
                 />

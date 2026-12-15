@@ -1,21 +1,21 @@
 const style = {
   version: 8,
-  glyphs: `https://storage.googleapis.com/carbonplan-data/tiles/glyphs/{fontstack}/{range}.pbf`,
+  glyphs: `https://carbonplan-maps.s3.us-west-2.amazonaws.com/basemaps/fonts/{fontstack}/{range}.pbf`,
   sources: {
     basemap: {
       type: 'vector',
       tiles: [
-        `https://storage.googleapis.com/carbonplan-research/articles/offset-project-fire/basemap/{z}/{x}/{y}.pbf`,
+        `https://carbonplan-data.s3.us-west-2.amazonaws.com/tiles/processed/basemap-expanded/{z}/{x}/{y}.pbf`,
       ],
       maxzoom: 5,
     },
     project: {
       type: 'geojson',
-      data: `https://storage.googleapis.com/carbonplan-research/articles/offset-project-fire/project-boundary.json`,
+      data: `https://carbonplan-data.s3.us-west-2.amazonaws.com/articles/offset-project-fire/project-boundary.geojson`,
     },
     fires: {
       type: 'geojson',
-      data: `https://storage.googleapis.com/carbonplan-research/articles/offset-project-fire/lionshead-fire-polygons.json`,
+      data: `https://carbonplan-data.s3.us-west-2.amazonaws.com/articles/offset-project-fire/lionshead-fire-polygons.json`,
     },
     'fire-label': {
       type: 'geojson',
@@ -178,7 +178,7 @@ const style = {
       },
       layout: {
         'text-ignore-placement': true,
-        'text-font': ['relative-faux-book'],
+        'text-font': ['Relative Faux Pro Book'],
         'text-field': ['format', ['get', 'name_en'], { 'font-scale': 1.2 }],
       },
     },
@@ -210,7 +210,7 @@ const style = {
       },
       layout: {
         'text-ignore-placement': true,
-        'text-font': ['relative-faux-book'],
+        'text-font': ['Relative Faux Pro Book'],
         'text-size': 20,
         'text-justify': 'left',
         'text-offset': [4.25, 2],
@@ -227,7 +227,7 @@ const style = {
       },
       layout: {
         'text-ignore-placement': true,
-        'text-font': ['relative-faux-book'],
+        'text-font': ['Relative Faux Pro Book'],
         'text-size': 20,
         'text-justify': 'left',
         'text-offset': [4, -6.25],
